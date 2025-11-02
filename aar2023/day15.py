@@ -1,0 +1,1 @@
+document = open('day15.txt', 'r')initializationSequence = document.read().split(',')Sum = 0for step in initializationSequence:    print(step)    current = 0    for char in step:        ASCIIcode = ord(char)        current += ASCIIcode        current *= 17        current %= 256    print(current)    Sum += currentprint(Sum)#507769
