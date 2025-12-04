@@ -11,7 +11,6 @@ def calculate_new_index_r(i):
     return i - 99 - 1
 
 for line in lines:
-    print(line)
     dir = line[0]
     steps = int(line[1:])
     if dir == 'L':
